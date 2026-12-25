@@ -121,6 +121,11 @@ This method of connecting a joystick works well for "bumper-car" style cars.
 ## [jeep](https://www.instructables.com/GoBabyGo-Make-a-Joystick-controlled-Ride-on-Car/)
 ![picture of joystick modified jeep](photos/jeep.jpg)
 
+## [Zupapa bumper car](https://gobabygocarswithjoysticks.github.io/gbg-pcb/instructions/car-specific/zupapa-bumper-car/instructions)
+![picture of zupapa bumper car](https://raw.githubusercontent.com/gobabygocarswithjoysticks/gbg-pcb/main/docs/instructions/car-specific/zupapa-bumper-car/photos/image0.jpg)
+
+## [Flybar bumper car](https://gobabygocarswithjoysticks.github.io/gbg-pcb/instructions/car-specific/flybar-bumper-car/instructions)
+![picture of flybar bumper car](https://raw.githubusercontent.com/gobabygocarswithjoysticks/gbg-pcb/main/docs/instructions/car-specific/flybar-bumper-car/photos/image0.jpg)
 
 ---
 This webpage is on github here: [https://github.com/gobabygocarswithjoysticks/index](https://github.com/gobabygocarswithjoysticks/index)
